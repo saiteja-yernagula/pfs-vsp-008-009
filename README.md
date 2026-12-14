@@ -1,12 +1,10 @@
-# 🚀 Python Full Stack Development Learning Hub
+# 🚀 Frontend Development Learning Hub
 
-Welcome to the Python Full Stack Development Learning Hub at **Codegnan IT Solutions**.
+Welcome to the Frontend Development Learning Hub at **Codegnan IT Solutions**.
 
-This learning journey takes students from understanding the fundamentals of web development to building interactive, database-driven full stack applications using modern frontend and backend technologies.
+This learning journey takes students from understanding the fundamentals of web development to building interactive, responsive, and modern web applications using HTML, CSS, Bootstrap, JavaScript, and React.
 
-The focus is on understanding concepts, implementing real-world logic, practising consistently, and developing applications independently through project-based learning.
-
-Use this repository to access learning materials, revise classroom concepts, practise coding, and build projects that demonstrate your technical skills.
+Use this repository to access classroom materials, revise concepts, practise coding, and build real-world frontend projects independently.
 
 **Learn the Concept. Practise the Skill. Build the Project. Become Industry-Ready.**
 
@@ -18,11 +16,11 @@ Use this repository to access learning materials, revise classroom concepts, pra
 
 Python Full Stack Trainer | Codegnan IT Solutions
 
-With **4 years of teaching experience** in Python Full Stack Development, I focus on helping students understand programming concepts through simple explanations, practical implementation, and real-world project development.
+With **4 years of teaching experience**, I focus on helping students understand frontend development concepts through simple explanations, practical implementation, and real-world project development.
 
 My teaching approach is centered around project-based learning, where students do not just learn technologies — they understand how to use them to solve problems and build applications.
 
-I believe every student has the potential to become a developer when they receive the right guidance, consistent practice, and opportunities to implement what they learn.
+I believe every student has the potential to become a developer with the right guidance, consistent practice, and opportunities to implement what they learn.
 
 ### 🎯 Teaching Philosophy
 
@@ -129,7 +127,7 @@ I believe every student has the potential to become a developer when they receiv
 
 ---
 
-## 🛠️ Full Stack Development Technology Stack
+## 🛠️ Frontend Technology Stack
 
 | Technology | Purpose |
 |---|---|
@@ -138,49 +136,52 @@ I believe every student has the potential to become a developer when they receiv
 | Bootstrap | Responsive UI development |
 | JavaScript | Dynamic functionality |
 | React | Modern frontend application development |
-| Python | Backend programming |
-| Django | Backend web application development |
-| Django REST Framework | REST API development |
-| MySQL | Relational database management |
+| React Router | Client-side navigation |
+| Vite | React project setup |
 | Git | Version control |
 | GitHub | Code repository and project portfolio |
 | VS Code | Development environment |
-| Postman | API testing |
+| Chrome DevTools | Debugging and testing |
 
 ---
 
 ## 🛒 Classroom Project — E-Commerce Application
 
-Students progressively develop an E-Commerce application by applying the concepts learned during classroom sessions.
+Students progressively develop an E-Commerce frontend application by applying the concepts learned during classroom sessions.
 
 ### Customer Features
 
-- Product listing and product details
+- Responsive homepage
+- Product listing
+- Product details page
 - Product search and filtering
 - Category-based product browsing
 - Shopping cart functionality
 - Add to cart and remove from cart
 - Quantity management
-- User registration and login
-- Order placement
-- Order history
+- Login and registration UI
+- Checkout interface
+- Order history UI
 
-### Admin Features
+### Admin Interface
 
-- Product management
-- Category management
-- Product creation and updates
-- Inventory management
-- Order management
+- Admin dashboard UI
+- Product management interface
+- Category management interface
+- Product creation and editing forms
+- Inventory management interface
+- Order management interface
 
 ### Learning Outcomes
 
 - Develop responsive user interfaces.
 - Implement dynamic application functionality.
 - Manage application state.
-- Integrate frontend and backend APIs.
-- Implement CRUD operations.
-- Understand real-world application workflows.
+- Create reusable React components.
+- Implement client-side routing.
+- Handle forms and validations.
+- Build interactive frontend workflows.
+- Understand component-based architecture.
 
 ---
 
@@ -202,7 +203,7 @@ Students are encouraged to choose their own application idea, design the interfa
 - Movie Ticket Booking Applications
 - Event Management Applications
 - Real Estate Applications
-- Fitness and Health Applications
+- Fitness Applications
 - Personal Portfolio Applications
 
 ### Independent Project Expectations
@@ -210,11 +211,11 @@ Students are encouraged to choose their own application idea, design the interfa
 Every student should:
 
 - Select a unique project theme.
-- Understand the requirements.
+- Understand the project requirements.
 - Design and develop the frontend.
 - Implement application functionality.
-- Integrate APIs wherever required.
-- Develop CRUD operations.
+- Create reusable components.
+- Implement responsive layouts.
 - Handle validations and errors.
 - Maintain clean and organized code.
 - Upload the project to GitHub.
@@ -232,10 +233,47 @@ Every student should:
 | Chrome DevTools | Debugging and testing |
 | Git | Version control |
 | GitHub | Project hosting |
-| Postman | API testing |
-| MySQL Workbench | Database management |
 | Node.js and npm | React development |
 | Vite | React project setup |
+
+---
+
+## ⚙️ Getting Started
+
+### Install the Required Tools
+
+Install the following tools before starting frontend development:
+
+- Visual Studio Code
+- Google Chrome
+- Git
+- Node.js and npm
+
+### Create a React Application Using Vite
+
+```bash
+npm create vite@latest my-frontend-app
+```
+
+Navigate into the project folder:
+
+```bash
+cd my-frontend-app
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in the terminal to view your application.
 
 ---
 
@@ -246,9 +284,9 @@ Every student should:
 - Understand the logic behind every implementation.
 - Revise concepts after each session.
 - Complete assigned hands-on exercises.
-- Build projects progressively.
 - Avoid blindly copying code.
 - Debug errors independently before seeking help.
+- Build projects progressively.
 - Maintain a GitHub repository.
 - Develop an individual project based on a selected theme.
 - Be prepared to explain the code and project functionality.
@@ -260,14 +298,16 @@ Every student should:
 
 Students should be able to:
 
-- Develop responsive websites using HTML, CSS and Bootstrap.
+- Develop responsive websites using HTML, CSS, and Bootstrap.
 - Write JavaScript programs and implement dynamic functionality.
 - Develop modern frontend applications using React.
 - Understand component-based architecture.
+- Create reusable React components.
+- Implement client-side routing.
+- Manage application state.
 - Integrate APIs into frontend applications.
-- Build CRUD-based applications.
-- Understand Python Full Stack application architecture.
-- Develop individual real-world projects.
+- Build interactive CRUD-based interfaces.
+- Develop individual real-world frontend projects.
 - Use Git and GitHub effectively.
 - Debug applications and solve programming problems.
 - Explain their projects confidently in technical interviews.
@@ -276,7 +316,7 @@ Students should be able to:
 
 ## ⭐ A Note to Students
 
-Learning web development is not just about writing code. It is about understanding how things work, solving problems, and developing the ability to build something independently.
+Learning frontend development is not just about writing code. It is about understanding how things work, solving problems, and developing the ability to build something independently.
 
 Do not focus only on completing the syllabus.
 
@@ -297,10 +337,10 @@ Remember:
 
 ## 🔗 Connect With Me
 
-- **LinkedIn:** [Your LinkedIn Profile](YOUR_LINKEDIN_URL)
-- **GitHub:** [Your GitHub Profile](YOUR_GITHUB_URL)
+- **LinkedIn:** [Saiteja Yernagula](https://www.linkedin.com/in/saiteja-yernagula)
+- **GitHub:** [Saiteja Yernagula](https://github.com/saiteja-yernagula)
 - **YouTube:** [TejaVerse](https://www.youtube.com/@tejaverse)
-- **Email:** [Your Professional Email](mailto:YOUR_EMAIL)
+- **Email:** [Saiteja@codegnan.com](mailto:Saiteja@codegnan.com)
 
 ---
 
