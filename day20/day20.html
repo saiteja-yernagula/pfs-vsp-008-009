@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+
+    <button onclick="clc('1')">1</button>
+    <button onclick="clc('2')">2</button>
+    <button onclick="clc('3')">3</button>
+    <button onclick="clc('4')">4</button>
+    <button onclick="clc('+')">+</button>
+    <button onclick="clc('-')">-</button>
+    <button onclick="calc()">=</button>
+    <button onclick="ac()">Ac</button>
+
+    
+    <script>
+        /*
+        functions
+        it is block of reusable code that is used to perform specific task 
+        when something invokes it
+
+        it is defined with function keyword followed by name followed by ()
+        may include parameters followed by {//block of code}
+
+       1) defining a function
+        function greet(){
+        //block of code
+        console.log('Hello user welcome to the page')
+        }
+
+       2) invoking or calling a function
+       greet()
+        
+
+
+       parameters - are like local variable which recieves the values
+
+       arguments- are the values that are passed while calling
+        */ 
+
+      
+
+
+
+       let box=0;
+       function clc(val){
+        box+=val
+        console.log(box)
+       }
+
+       function calc(){
+        let final=eval(box)
+        console.log(final)
+       }
+
+       function ac(){
+        box=0
+        console.log('cleared')
+       }
+
+    /*
+    points
+    1) function name stores function defintion
+    2) logging of the function calling will give you the return value
+    3) statements after return  will not be executed
+    4) named functions can only be hoisted
+
+
+
+    1) create a button with a function name - collectdetails()
+    2) within the function take  3 inputs,output, adding to the container
+    3) css with grid
+    */   
+   greet('jessy')//calling
+   
+      function greet(n='dear'){
+        console.log(`Hello ${n} welcome to the page`)
+        return 3+2
+        console.log('hello world')
+        console.log('hello world')
+        console.log('hello world')
+        console.log('hello world')
+        }
+
+       console.log(greet)//defintion
+       console.log(greet('john'))//defintion+return value
+    </script>
+</body>
+</html>
