@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        /*
+        
+        string
+        it is a collection of characeters that are enclosed in '' or " " or ``
+
+        how to define string
+        let str='hello world'
+
+        methods
+        1) length
+        it specifies the length of the string
+        console.log(str.length)
+
+        2) charAt
+        it specifies the character at specified index
+        console.log(str.charAt(0))//h
+        console.log(str.charAt(4))//o
+
+        3) at
+        it specifies the character at specified index and negative indexes also allowed
+        console.log(str.at(-1))//d
+        console.log(str.at(-3))//r
+
+        4) charCodeAt
+        it specifies the ascci value at specified index
+        console.log(str.charCodeAt(1))//101
+
+        5) toUpperCase
+        it converts the characters into uppercase
+
+           toLowerCase
+        it converts the characeters into lowercase
+        console.log(str.toUpperCase())//HELLO WORLD
+        console.log(str.toLowerCase())//HELLO WORLD
+
+        6) slice
+        it is used to extract a portion of the string
+        slice(starting index, ending index)
+          console.log(str.slice(4,8))//o wo
+        console.log(str.slice(8))//rld
+        console.log(str.slice(-6))// world
+
+        7) trim
+        it will remove the space from the begginning and ending
+
+        let str2='               javascript is amazing                 ' 
+        console.log(str2.trim())//javascript is amazing
+
+        8) split
+        it will convert the string into array
+        
+        console.log(str2.trim().split(''))//[j a v a] 
+        console.log(str2.trim().split(' '))//[javascript , is ,amazing] 
+        console.log(str2.trim().split('a'))// ['j', 'v', 'script is ', 'm', 'zing']
+
+        how to reverse a string
+        console.log(str2.trim().split('').reverse().join(''))//reverse a string
+
+        9) concat
+
+        it is used concat multipple strings
+         let name='john'
+        let city='vizag'
+        console.log(name.concat(" ",city))
+
+        10) repeat
+
+        */ 
+        let str='hello world'
+        str[0]='z'//string is immutable
+        console.log(str)//hello world
+        console.log(str[0])//h
+        console.log(str[-1])//undefined
+        console.log(str.length)
+        console.log(str.charAt(0))
+        console.log(str.charAt(4))//o
+        console.log(str.at(-1))//d
+        console.log(str.at(-3))//r
+        console.log(str.charCodeAt(1))//101
+        console.log(String.fromCharCode(65))//A
+        console.log(str.toUpperCase())//HELLO WORLD
+        console.log(str.toLowerCase())//HELLO WORLD
+
+        console.log(str.slice(4,8))//o wo
+        console.log(str.slice(8))//rld
+        console.log(str.slice(-6))// world
+
+        let str2='               javascript is amazing                 ' 
+        console.log(str2.trim())//javascript is amazing
+
+        console.log(str2.trim().split(''))//[j a v a] 
+        console.log(str2.trim().split(' '))//[javascript , is ,amazing] 
+        console.log(str2.trim().split('a'))// ['j', 'v', 'script is ', 'm', 'zing']
+
+
+
+        console.log(str2.trim().split('').reverse().join(''))//reverse a string
+
+        let name='john '
+        let city='vizag'
+        console.log(name.concat(" ",city))
+
+        console.log(name.repeat(5))
+        console.log(str2.replace('javascript','react'))
+
+        /*search methods
+        
+        1) indexof
+        it is used to find the index of a particular character
+         if not fount it will return -1
+        2) includes
+        it will check the whether the particular substring present in the string or not
+        it will true or false
+
+        */
+       console.log(name.indexOf('j'))//0
+       console.log(name.indexOf('o'))//1
+
+       console.log(str2.includes('javascript'))
+
+
+       function ispalindrome(str){
+        let str2=str.split('').reverse().join('')
+        console.log(str==str2)
+       }
+       ispalindrome('mom')
+       ispalindrome('daddy')
+
+       let c=0
+       for (let i of str2.trim()){
+
+        if('aeiou'.includes(i)){
+            c++
+        }
+       }
+       console.log('vowels count',c)
+
+        
+
+    </script>
+</body>
+</html>
