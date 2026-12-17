@@ -116,10 +116,60 @@
             <small id="cpassworderror"></small>
         </div>
 
-        <button type="submit">submit</button>
+        <button type="submit" class="submit-btn">submit</button>
 
         <div id="successmessage"></div>
     </form>
+
+    <script>
+        let registerform=document.getElementById('registerform')
+        registerform.onsubmit=function(e){
+            e.preventDefault()
+
+            let name=document.getElementById('name')
+            let mail=document.getElementById('mail')
+            let password=document.getElementById('password')
+            let cpassword=document.getElementById('cpassword')
+
+            let nameerror=document.getElementById('nameerror')
+            let mailerror=document.getElementById('mailerror')
+            let passworderror=document.getElementById('passworderror')
+            let cpassworderror=document.getElementById('cpassworderror')
+
+            let success=document.getElementById('successmessage')
+
+            let isvalid=true
+            if(name.value==''){
+                nameerror.innerHTML='Name is required'
+                isvalid=false
+            }
+
+let emailpattern=/[a-z0-9.]+@[a-z]+\.[a-z]{3}/
+let passwordpattern=/(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9])(?=.*[@#$%^]).{8,12}/
+
+            if(!mail.value.match(emailpattern)){
+              mailerror.innerHTML='Enter valid email'
+              isvalid=false
+            }
+
+
+            if(!password.value.match(passwordpattern)){
+        passworderror.innerHTML='Password must contain uppercase, number ,special and minimum 8 characters'
+              isvalid=false
+            }
+
+            if(password.value!=cpassword.value){
+                cpassworderror.innerHTML='password is not matching'
+            }
+
+            
+            if (isvalid){
+                success.innerHTML='Form submitted successfully'
+            }
+
+
+        }
+    </script>
 
     
 
