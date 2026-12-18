@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        /*
+        array
+        it is used to store multiple items in a single variable
+        can be accessed using numbered index
+        it can be homogenous and heterogeneous
+        it is mutable
+
+        //define arr
+        let arr=['html','css','js']
+
+        //access whole array
+        console.log(arr)
+
+        //acccess an item
+        console.log(arr[0])//html
+        console.log(arr[1])//css
+        console.log(arr[-1])//undefined
+
+
+        methods
+        1) length
+        it counts the no of items
+        console.log(arr.length)
+
+        2) at
+        it specified the item at specified index
+        console.log(arr.at(0))//html
+        console.log(arr.at(-1))//python
+
+        3) splice 
+        it is used to update,add and modifty the items in an array
+
+        arr.splice(startindex,delcount,item1,item2,item3)
+           //splice- add,modify,delete
+        //delete
+        arr.splice(-1,1)
+
+        //modify
+        arr.splice(0,3,'python','java','mongodbb')
+
+        //add
+        arr.splice(3,0,'html','css','js')
+        console.log(arr)
+
+        4) push
+        it will add the item at the ending
+        5) pop
+        it will remove the item at the ending
+
+        6) unshift
+        it will add the item at the beginning
+
+        7) shift
+        it will remove the item at the beginning
+
+        8) reverse
+        console.log(arr.reverse())
+
+        9) join
+        it will convert the array into sting based on the separator
+
+        console.log(arr.reverse())
+        console.log(arr.join(' '))
+        console.log(arr.join('-'))
+        console.log(arr.join(' tech '))
+
+    10) concat 
+      it is used to merge two or more arrays
+        console.log(arr.concat(['mysql'],['flask']))
+
+11) flat
+it will convert multi dimensional array into
+singe dimensional
+        console.log(arr2.flat(4))
+
+    12) slice
+    it is used to slice out the part of an array
+        console.log(arr.slice(0,5))
+
+        index of
+    13) it will return the index of a particular item
+        console.log(arr.indexOf('js'))
+   
+    14) includes
+    it will check the existenece of a item
+    returns  true or false
+            console.log(arr.includes('bootstrap'))
+        console.log(arr.includes('Bootstrap'))
+
+
+      
+    objects
+it is used to store the data in key value pairs
+it can accessed by named index
+
+//define
+let obj={
+name:'john'
+}
+
+//access
+console.log(obj)
+
+//each value- dot knotation or square knotation
+console.log(obj.name)
+console.log(obj['name'])
+
+        */ 
+
+           //define arr
+        let arr=['html','css','js']
+
+        //access whole array
+        console.log(arr)
+
+        //acccess an item
+        console.log(arr[0])//html
+        console.log(arr[1])//css
+        console.log(arr[-1])//undefined
+
+        //how array is mutable
+        arr[0]='html5'
+        //how to add
+        arr[3]='react'
+        arr[4]='python'
+
+        console.log(arr)
+
+        console.log(arr.length)
+        console.log(arr.at(0))//html
+        console.log(arr.at(-1))//python
+
+        //splice- add,modify,delete
+        //delete
+        arr.splice(-1,1)
+
+        //modify
+        arr.splice(0,3,'python','java','mongodbb')
+
+        //add
+        arr.splice(3,0,'html','css','js')
+
+        arr.push('bootstrap')
+        arr.push('tailwind css')
+        arr.pop()
+        arr.unshift('web fundamentals')
+        arr.unshift('basiccs')
+        arr.shift()
+        
+        console.log(arr.reverse())
+        console.log(arr.join(' '))
+        console.log(arr.join('-'))
+        console.log(arr.join(' tech '))
+
+        console.log(arr.concat(['mysql'],['flask']))
+
+
+        console.log(arr)
+        console.log(arr.slice(0,5))
+
+        // search methods
+        console.log(arr.indexOf('js'))
+        console.log(arr.includes('bootstrap'))
+        console.log(arr.includes('Bootstrap'))
+
+        // let arr2=[['html','css',['js',['reacct',['mysl']]]]]
+        // console.log(arr2.flat(4))
+
+        //define
+let obj={
+name:'john'
+}
+
+//access
+console.log(obj)
+
+//each value- dot knotation or square knotation
+console.log(obj.name)
+console.log(obj['name'])
+
+// add
+obj.age='25'
+obj['city']='hyd'
+
+//modify
+obj['city']='vizag'
+
+//delete
+delete obj['age']
+
+// add the all key of object in an array
+console.log(Object.keys(obj))
+// add the all values of object in an array
+console.log(Object.values(obj))
+//it will add each key valu pairs into an array
+console.log(Object.entries(obj))
+
+console.log(obj)
+
+
+
+let obj2={
+    name:'jessy'
+}
+
+//it will allow the only modification
+// Object.seal(obj2)
+
+//it wont allow add,delete and modfications
+Object.freeze(obj2)
+obj2.name='jesssyyyyyy'
+obj2.age=25
+obj2.age=26
+delete obj2.name
+console.log(obj2)
+
+    </script>
+</body>
+</html>
