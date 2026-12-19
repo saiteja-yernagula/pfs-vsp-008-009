@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+/*
+destructuring
+it is a process of extracting values from object and array and assigining it to variables
+ */ 
+      let skills=[[['html','css'],['js','react']],[['python','java'],['fastapi','springboot']]]
+
+      console.log(skills[1][1][0])
+     let [
+        [static,dynamic],
+        [programs,frameworks]
+    ]=skills
+      console.log(frameworks[0])
+
+      let obj={
+        name:'john',
+        age:25,
+        address:{
+            city:'hyd',
+            state:'telangana'
+        }
+      }
+     console.log(obj.address.state)
+
+     let {name,age,address:{city,state}}=obj
+     console.log(city,state)
+
+
+    //  shallow copy- when the references are assigned to the variable
+     let a=['html','css','js']
+     let b=a
+     b[0]='web fundamentals'
+     console.log(a)//'html','css','js'
+     console.log(b)//'web fundamentals','css','js'
+
+
+     //deep copy- when the values are assigned 
+     let c=['html','css','js']
+     let d=[...c]
+     d[0]='web fundamentals'
+     console.log(c)
+     console.log(d)
+
+    //  spread operator
+    // it is used to spread the values of iterables lke strings,,arrays and objects
+    //it is used for deep copying
+    //it is also used for merging
+
+    //shallow  copy
+    let obj1={
+        name:'john'
+    }
+    let obj2=obj1
+    obj2.name='jessy'
+
+    console.log(obj1)
+    console.log(obj2)
+    //deep copy
+     let obj3={
+        name:'john'
+    }
+    let obj4={...obj3}
+    obj4.name='jessy'
+
+    console.log(obj3)
+    console.log(obj4)
+    // merging using spread operator
+    let arr1=['html','css']
+    let arr2=['js','react']
+    let frontend=[...arr1,...arr2,'bootstrap']
+    console.log(frontend)
+
+    let std={
+        name:'john'
+    }
+    let std2={
+        age:25
+    }
+    console.log({...std,...std2})
+
+    let str='hello'
+    console.log([...str])
+
+    // hof- hof functions are the function which takes another fuunc as a argument and makes the necessary changes
+    //map filter reduce sort find
+    // map - it is used to create the transformed array by applying provided function for every element
+    /*
+    let arr=[1,2,3,4,5]
+    let double=arr.map((val,ind,ar)=>{
+    console.log(val)//values
+    console.log(ind)//01234
+    console.log(ar)//[1,2,3,4,5][1,2,3,4,5][1,2,3,4,5][1,2,3,4,5][1,2,3,4,5][1,2,3,4,5]
+     return val+val
+    })
+    */ 
+
+     let arr=[1,2,3,4,5]
+    
+    let double=arr.map((val,ind,ar)=>{
+    console.log(val)//values
+    console.log(ind)//01234
+    console.log(ar)//[1,2,3,4,5][1,2,3,4,5][1,2,3,4,5][1,2,3,4,5][1,2,3,4,5][1,2,3,4,5]
+  
+     return val+val
+    })
+    
+    console.log(double)
+
+    let triple=arr.map(val=>val+val+val)
+    console.log(triple)
+
+    // filter - it is used to create filtered array by applying boolean function for every element
+    let evenarr=arr.filter((val,ind,ar)=>{
+        return val%2==0
+    })
+    console.log(evenarr)
+
+    //reduce 
+    // it converts the array of elements into singe value by applying a provided function
+    let total=arr.reduce((acc,val,ind,ar)=>{  
+    return val+acc
+    },0)
+    console.log(total)
+
+    // sort 
+    // it sorts the array of element in asscending adn descending order
+    let data=[34,65,23,772,233,7,11]
+    let data1=[...data].sort((a,b)=>{
+     return a-b
+    })
+    console.log(data1)
+
+    let data2=[...data].sort((a,b)=>{
+     return b-a
+    })
+    console.log(data2)
+
+
+    
+    </script>
+</body>
+</html>
