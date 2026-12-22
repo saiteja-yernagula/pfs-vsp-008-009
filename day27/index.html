@@ -75,7 +75,35 @@
 
 
         /* 
-         let products = [
+       
+
+        */
+    </style>
+</head>
+
+<body>
+    <h1>Simple Shopping App</h1>
+    <div class=controls>
+        <input type="text" placeholder="search products..." id="search">
+
+        <select name="" id="category">
+            <option value="all">All categories</option>
+            <option value="electronics">Electronics</option>
+            <option value="fashion">Fashion</option>
+            <option value="accessories">Accessories</option>
+        </select>
+
+        <select name="" id="sort">
+            <option value="default">Default order</option>
+            <option value="low">Price Low - High</option>
+            <option value="high">Price High - Low</option>
+        </select>
+        <button id="allbtn">Show all</button>
+    </div>
+    <div id="products"></div>
+
+    <script>
+          let products = [
             {
                 name: "Headphones",
                 category: "Electronics",
@@ -120,13 +148,34 @@
             }
         ];
 
-        */
-    </style>
-</head>
+//to display given array data products
+        function displayproducts(data){
+            let container=document.getElementById('products')
+            output=''
+            data.map((val)=>{
+                return output+=`
+                <div class='card'>
+                    <i class='emoji'>${val.emoji}</i>
+                    <h3>${val.name}</h3>
+                    <p >${val.category}</p>
+                    <h2 class='price'>₹ ${val.price}</h2>
+                    <p>stock: ${val.stock}</p>
+                </div>
+                `
+            })
+            container.innerHTML=output
+        }
+        displayproducts(products)
 
-<body>
-
-    
+//search
+     let search=document.getElementById('search')
+     search.addEventListener('input',function(){
+       let arr=products.filter((val,ind)=>{
+        return val.name.toLowerCase().includes(search.value.toLowerCase())
+       })
+       displayproducts(arr) 
+     })
+    </script>
    
 </body>
 </html>
