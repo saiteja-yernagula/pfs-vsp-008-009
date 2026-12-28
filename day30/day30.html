@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        /*
+        api- application programming interface
+
+        promises
+        it represents the eventual completion or failure of aysnchronous operation
+
+        how to consume promise
+        1) .then.catch
+        2) async await
+
+
+        fetch()-it is ussed to make an api call
+        
+        */ 
+
+        let apilink='https://fakestoreapi.com/products'
+
+        fetch(apilink)
+        .then((res)=>res.json())
+        .then((finalres)=>console.log(finalres))
+        .catch((err)=>console.log(err))
+
+
+        async function getapidata(){
+        try{
+             let res=await fetch(apilink)
+         let finalres=await res.json()
+         console.log(finalres)
+        }catch(err){
+            console.log(err)
+        }
+        }
+        getapidata()
+
+    </script>
+</body>
+</html>
