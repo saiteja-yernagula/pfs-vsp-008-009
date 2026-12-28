@@ -94,6 +94,27 @@
         <h2 id="humid">humid:</h2>
       </div>
     </div>
+
+    <script>
+
+      async function getapidata(){
+        let city=document.getElementById('city')
+        let url=`https://api.openweathermap.org/data/2.5/weather?q=${city.value}&units=metric&appid=466ddaa21a8de191e9f608bd11a56acb`
+        let res=await fetch(url)
+        let finalres=await res.json()
+
+        let name=document.getElementById('name')
+        let temp=document.getElementById('temp')
+        let state=document.getElementById('state')
+        let humid=document.getElementById('humid')
+        name.innerHTML="Name: "+ city.value
+        temp.innerHTML="Temp: "+ finalres.main.temp
+        state.innerHTML="State: "+ finalres.weather[0].main
+        humid.innerHTML="Humid: "+ finalres.main.humidity
+
+        console.log(finalres)
+      }
+    </script>
    
    
   

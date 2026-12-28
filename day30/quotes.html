@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .parent{
+            height:100vh;
+            text-align: center;
+            padding:200px 10px
+        }
+        #container{
+            background:rgb(240, 102, 243);
+            color:white;
+            padding:20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <h1 id="container"></h1>
+        <button onclick="getapidata()">generate random quote</button>
+    </div>
+    <script>
+
+
+   async function getapidata(){
+    let random=Math.round(Math.random()*100)
+   let url=`https://dummyjson.com/quotes/${random}`
+   let res=await fetch(url)
+   let finalres=await res.json()
+   console.log(finalres.quote)
+   let container=document.getElementById('container')
+   container.innerHTML=finalres.quote
+   }
+   getapidata()
+
+
+    </script>
+</body>
+</html>
