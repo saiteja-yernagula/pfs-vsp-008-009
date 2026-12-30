@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        /*
+        closure 
+        when an inner function can able to remember and can able to modify
+        the variable which is defined in outer function even after the executtion
+        of outer function
+
+
+        scopes
+        var let const
+        localstorage
+        */ 
+       function outer(){
+           let c=0
+        console.log('outer is executed')
+        return function (){
+            console.log('inner is executed')
+            console.log(c)
+            c++
+        }
+       }
+
+    //   console.log(outer) code
+    // outer()--calling
+    // console.log(outer())
+    // outer()()//0
+    // outer()()//0
+
+    let a=outer()
+    a()
+    a()
+
+    /*
+    
+    scopes
+    it is a life or accessibility of an variable
+
+    1) global scope- let const var
+    variable which are defined in global level can able to access anywhere in the code
+
+    2) block scope- let and const
+    variable which are defined inside the block can able to access within the block only
+
+    3) local scope-var let const
+    variable which are defined inside the function can able to access wihing the funcion only
+    var founder='sai ram sir'
+    let founder1='saketh sir'
+   const founder2='sai kiran sir'
+   console.log(founder)
+   console.log(founder1)
+   console.log(founder2)
+   
+   {
+    var sqltrainer='malli sir'
+    let frontendtrainer='teja'
+    const aptitudetrainer='yogitha mam'
+    console.log(founder)
+   console.log(founder1)
+   console.log(founder2)
+   console.log(sqltrainer)
+   console.log(frontendtrainer)
+   console.log(aptitudetrainer)
+   }
+   console.log(sqltrainer)
+//    console.log(aptitudetrainer)
+//    console.log(frontendtrainer)
+
+   function  classroom(){
+    var std1='prasanth'
+    let std2='anwar'
+    const std3='bhadra'
+    console.log(founder)
+    console.log(founder1)
+    console.log(founder2)
+    console.log(std1,std2,std3)
+}
+classroom()
+//    console.log(std1)
+
+
+
+differences between var let const
+
+variable terms
+
+variable declartion
+var a;
+
+undefind
+console.log(a)
+
+assignment
+var a;
+a=10
+a=20
+
+initializaion
+var a=20
+
+hoisting
+console.log(a)
+var a=10
+
+
+var 
+var can be redclared 
+var can be reassigned
+scopes-global,local
+var can be hoisted
+
+
+let 
+let cannot be redelared
+let can be reassigned
+scopes-global,block,local
+let cannot be hoisted becuse it was in tdz(tempororal dead zone)
+
+
+const
+const cannot be redelared
+const cannot be reassiggned
+scopes-global,block,local
+const cannot be hoisted becuse it was in tdz(tempororal dead zone)
+
+*/ 
+// var b;
+// var b;
+// let b
+// let b
+// const b
+// const b
+
+// var b;
+// b=10;
+// console.log(b)
+//    const b;
+// b=10;
+// b=20
+// console.log(b)
+
+// console.log(b)
+// let b=10
+
+
+/*
+localstorage
+
+how to store data
+let student='prasanth'
+localStorage.setItem('pfs8student',student)
+
+how to get
+
+let data=localStorage.getItem('pfs8student')
+console.log(data)
+*/ 
+
+let student='prasanth'
+localStorage.setItem('pfs8student',student)
+
+
+let data=localStorage.getItem('pfs8student')
+console.log(data)
+
+let students=['anwar','prasanth']
+localStorage.setItem('pfs8students',JSON.stringify(students))
+
+let stddata=JSON.parse(localStorage.getItem('pfs8students'))
+console.log(stddata)
+
+    </script>
+</body>
+</html>
