@@ -1,5 +1,3 @@
-Here is your **complete updated Frontend Development Learning Hub README**, including the complete module notes link and mandatory frontend interview question bank.
-
 # 🚀 Frontend Development Learning Hub
 
 Welcome to the Frontend Development Learning Hub at **Codegnan IT Solutions**.
