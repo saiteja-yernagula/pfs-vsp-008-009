@@ -397,5 +397,3 @@ Remember:
 Learn. Practise. Build. Debug. Grow. 🚀
 
 Happy Coding!
-
-Add a clear table of contentsAdd direct project submission instructions
