@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #grandparent{
+            background:blue;
+            padding:30px;
+        }
+             #parent{
+            background:rgb(227, 31, 100);
+            padding:30px;
+        }
+    </style>
+</head>
+<body>
+
+
+    <input type="search" id="inp1" placeholder="searh products">
+
+    <input type="text" id="inp2" placeholder="write your notes">
+    <div id="res2">not yet started</div>
+
+
+    <button id="inp3">click to place an order</button>
+    <div id="res3">not placed anything</div>
+
+
+    <div id="grandparent">
+        <div id="parent">
+            <button id="child">click</button>
+        </div>
+    </div>
+
+    <script>
+        /*
+        Debouncing
+        Debouncing is a technique in JavaScript used to control how frequently a function executes.
+It delays the execution of a function until the user stops performing an action for a specified amount of time.
+
+        throttling
+        Throttling is a technique used to limit how frequently a function can execute.
+Even if an event happens many times, the function executes at most once during a specified time interval.
+
+        event bubbling
+        it is a behaviour where event propogates from child to parent
+
+        event capturing- true
+        it is a behaviour where event propogates from parent to child
+
+        e.stopPropagation()
+        event binding
+        */ 
+       let inp1=document.getElementById('inp1')
+       c1=0
+       let timer1;
+       inp1.addEventListener('input',function (){
+        clearTimeout(timer1)
+        timer1=setTimeout(() => {
+            
+            console.log('api called ',c1)
+            c1++
+        }, 500);
+       })
+
+       let inp2=document.getElementById('inp2')
+       let res2=document.getElementById('res2')
+       let timer2;
+       inp2.addEventListener('input',function(){
+        res2.innerHTML='still writing'
+        clearTimeout(timer2)
+        timer2=setTimeout(() => {
+        res2.innerHTML='doc saved'
+        }, 500);
+       })
+
+       let inp3=document.getElementById('inp3')
+       let res3=document.getElementById('res3')
+       let allowclick=true
+       let c3=0
+
+       inp3.addEventListener('click',function(){
+           res3.innerHTML='order processing'
+        if(allowclick){
+            allowclick=false
+            setTimeout(() => {
+                c3++
+                res3.innerHTML='order placed '+c3
+                allowclick=true
+            }, 2000);
+        }
+      
+
+
+       })
+
+       let grandparent=document.getElementById('grandparent')
+       let parent=document.getElementById('parent')
+       let child=document.getElementById('child')
+       grandparent.addEventListener('click',function(){
+        console.log('grand parent is clicked')
+       })
+
+         parent.addEventListener('click',function(e){
+             
+             console.log(' parent is clicked')
+            })
+            
+            child.addEventListener('click',function(e){
+             e.stopPropagation()
+        console.log('child  is clicked')
+       })
+    </script>
+</body>
+</html>

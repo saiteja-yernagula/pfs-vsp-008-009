@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Delegation</title>
+</head>
+<body>
+
+    <h2>Select Your Subject</h2>
+
+    <div id="subjects">
+        <button>HTML</button>
+        <button>CSS</button>
+        <button>JavaScript</button>
+        <button>React</button>
+    </div>
+
+    <h3 id="result">No subject selected</h3>
+
+    <script>
+
+        let subjects = document.getElementById("subjects");
+
+        let result = document.getElementById("result");
+
+
+        // Single event listener on parent
+
+        subjects.addEventListener("click", function(event) {
+
+            if (event.target.tagName === "BUTTON") {
+
+                result.innerText =
+                    "You selected: " + event.target.innerText;
+
+            }
+
+        });
+
+    </script>
+
+</body>
+</html>
