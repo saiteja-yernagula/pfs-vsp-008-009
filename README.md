@@ -127,21 +127,66 @@ I believe every student has the potential to become a developer with the right g
 
 ---
 
+## 📖 Complete Module Notes — Access All Learning Materials
+
+All frontend development classroom notes, explanations, examples, coding exercises, and learning materials are available in the Google Drive folder.
+
+### 📂 [Access All Frontend Module Notes](https://drive.google.com/drive/folders/1asrh3293xHFtJjxjTncp4nj8vBRb1DPZ?usp=drive_link)
+
+**Student Instructions:**
+
+- Access and revise notes from all modules.
+- Practise the examples covered in classroom sessions.
+- Understand concepts instead of memorising code.
+- Refer to the notes while completing assignments and projects.
+- Revise regularly for technical interviews.
+
+**Make sure you regularly access and revise the notes from every module.**
+
+---
+
+## 🎯 Frontend Interview Question Bank — Mandatory Preparation
+
+This question bank contains important frontend interview questions for freshers.
+
+### 📄 [Access Frontend Interview Question Bank](https://drive.google.com/file/d/1UYN5iKkcudneR2So63lWqNsp0ovO6rye/view?usp=sharing)
+
+**⚠️ Every question in this question bank is mandatory for every student to learn and prepare.**
+
+### Important Instructions
+
+- Every question in the question bank must be prepared.
+- Understand the concepts behind every answer.
+- Practise explaining answers in your own words.
+- Avoid memorising answers without understanding.
+- Revise questions regularly.
+- Be prepared to answer these questions confidently during technical interviews.
+
+### Interview Preparation Goal
+
+This question bank is designed to cover approximately **70% of the frontend interview questions commonly asked to freshers**.
+
+Do not just read the questions. Understand, practise, revise, and prepare to explain every answer confidently.
+
+**Your goal is not just to complete the question bank. Your goal is to become interview-ready.**
+
+---
+
 ## 🛠️ Frontend Technology Stack
 
-| Technology | Purpose |
-|---|---|
-| HTML | Web page structure |
-| CSS | Styling and responsive design |
-| Bootstrap | Responsive UI development |
-| JavaScript | Dynamic functionality |
-| React | Modern frontend application development |
-| React Router | Client-side navigation |
-| Vite | React project setup |
-| Git | Version control |
-| GitHub | Code repository and project portfolio |
-| VS Code | Development environment |
-| Chrome DevTools | Debugging and testing |
+| Technology      | Purpose                                 |
+| --------------- | --------------------------------------- |
+| HTML            | Web page structure                      |
+| CSS             | Styling and responsive design           |
+| Bootstrap       | Responsive UI development               |
+| JavaScript      | Dynamic functionality                   |
+| React           | Modern frontend application development |
+| React Router    | Client-side navigation                  |
+| Vite            | React project setup                     |
+| Git             | Version control                         |
+| GitHub          | Code repository and project portfolio   |
+| VS Code         | Development environment                 |
+| Chrome DevTools | Debugging and testing                   |
 
 ---
 
@@ -227,14 +272,14 @@ Every student should:
 
 ## 🧰 Recommended Tools
 
-| Tool | Purpose |
-|---|---|
-| VS Code | Code editor |
+| Tool            | Purpose               |
+| --------------- | --------------------- |
+| VS Code         | Code editor           |
 | Chrome DevTools | Debugging and testing |
-| Git | Version control |
-| GitHub | Project hosting |
-| Node.js and npm | React development |
-| Vite | React project setup |
+| Git             | Version control       |
+| GitHub          | Project hosting       |
+| Node.js and npm | React development     |
+| Vite            | React project setup   |
 
 ---
 
@@ -251,25 +296,25 @@ Install the following tools before starting frontend development:
 
 ### Create a React Application Using Vite
 
-```bash
+```
 npm create vite@latest my-frontend-app
 ```
 
 Navigate into the project folder:
 
-```bash
+```
 cd my-frontend-app
 ```
 
 Install dependencies:
 
-```bash
+```
 npm install
 ```
 
 Start the development server:
 
-```bash
+```
 npm run dev
 ```
 
@@ -289,6 +334,7 @@ Open the local URL displayed in the terminal to view your application.
 - Build projects progressively.
 - Maintain a GitHub repository.
 - Develop an individual project based on a selected theme.
+- Prepare every question from the frontend interview question bank.
 - Be prepared to explain the code and project functionality.
 - Focus on practical skills and problem-solving.
 
