@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        /*
+        javascript- it is a interpreted programming language used to add functionality (dynamic nature)
+        to the webpages
+
+        ex: addtocart,filters,search,validations,dynamic cards and api callling
+
+        synchronous code - which executes line by line -doesnt take time
+        asynchronous code- which executes parallely -which takes time
+
+        datatypes
+        primitive- string, number,undefined ,boolean ,null
+        non primitve- arrays,object, functions
+
+        variables
+        var- can redeclared,can reassign, hoisting possible, global and local scope
+        let -cannot redeclared,can reassign, hoisting cannot (tdz),global ,block and local scope
+        const -cannot redeclared,cannot reassign,hoisting cannot (tdz) - global,block and local scope
+
+        hoisting
+        it is a behaviour where the declaration of a variable and function are moved to top even before the 
+        execution
+
+        functions
+        it is block of reusable code which performs the specific task when something invokes it
+
+        types
+        1) named functions
+        2) anonymous func
+        3) arrow func- concise way of writing a func
+        4) callback func- when a function definiton passed to  another func as an arugment annd 
+                       later executes in outer fun
+        5) self invoking func
+
+        closures
+        when an innerfunc can able to remember and modify the variable which is defined in outer func
+        even after execution of the outer function
+
+        dom-document object model
+        it is used to manipulate the html ,css from js
+
+        methods
+        getELementbyid
+        getELementbytagname
+        getELementbyclassNames
+
+        properties
+        .innerHTML=
+        .style.color=
+
+        addEventListener('type of event', callback)
+
+        type of events
+        input
+        click
+        change
+        dblclick
+        submit
+        reset
+        mouseover
+        mouseout
+
+        regex
+        let pattern=/[a-z]+/
+        let str='hello'
+        console.log(str.match(pattern))
+
+        higher order functions
+        when a function takes another function as an argument
+
+        map
+        it creates the transformed array by appling provided function forc every element
+
+        filter
+        it creates the filtered array by appling boolean  function forc every element
+
+        
+        reduce- count,avg,total
+        it converts the arr of elements into single value
+
+        sort
+        it sorts arr of elemenets in asscending adn descending order
+
+        find
+        it will find the first occurenece of specific element based on the condition
+
+        es-6 concepts
+        1) let const
+        2) arrow functions
+        3) localstorage
+           localStorage.setItem('key',value)
+           localStorage.setItem('key',JSON.stringify(value))
+           localStorage.getItem('key')
+           JSON.parse( localStorage.getItem('key'))
+        4) destructuring
+           it is a process of extracting value from an arr or object and assigning to the variables
+           let arr=[1,2,3]
+           let [one,two,three]=arr
+           console.log(one)
+
+        5) spread operator
+           it is used to merge the arrays or objects
+           it creates deep copy
+           let a=[1,2,3]
+           let b=[...a]
+
+        6) asynchronous topics
+           promises
+           it is a object that represent the eventual completion or failure of an asynchr operatio
+
+           three states of promise
+           1) failed
+           2) fullfilled
+           3) pending
+
+           creating a promise
+           consuming a promise
+           1)  .then.catch ----promise chaining
+           2) async await 
+              async - it makes the functiona as asynchronous
+              await - lt pauses the execution until promise has been settled
+
+              api  calling
+              fetch() - it is used to make an network request and it will returns promise
+
+              fetch(url).then((val)=>val.json())
+              .then((finalval)=>console.log(finalval))
+                .catch((err)=>console.log(err))
+                
+              async function getdata(){
+              let data=await fetch(url)
+              let finaldata=await  data.json()
+              console.log(finaldata)
+              }
+              getdata()
+
+              debouncing
+              it is a technique which control how frequently a function executes
+              throttling
+              it is a technique which control how frequently a function executes but it will execute one
+              time first
+
+              event bubbling
+              when a event propogates from child to parent
+              event capturing
+              when a event propogates from parent to child 
+              
+              event delegation
+              adding a event to the parent so that every chilld can able to access the event
+
+              e.stopPropagation()
+              it will prevent the event bubbling
+              
+
+
+
+        
+        */ 
+    </script>
+</body>
+</html>
